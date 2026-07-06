@@ -1,0 +1,18 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit {{entryname}}</title>
+    <link href="{% static 'encyclopedia/styles.css' %}" rel="stylesheet">
+</head>
+<body>
+    <form action="" method="post">
+        {%csrf_token%}
+        <input type="text" name="content" id="" value="{{entrycontent}}">
+        <input type="submit" value="Edit page">
+    </form>
+</body>
+</html>

@@ -1,11 +1,17 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{entry_name}}</title>
+    <link href="{% static 'encyclopedia/styles.css' %}" rel="stylesheet">
 </head>
 <body>
     {{entry_md|safe}}
+    <div id="link-container">
+        <a href="{%url 'edit' entryname=entry_name%}" id="link">Edit Page</a>
+    </div>
 </body>
 </html>
